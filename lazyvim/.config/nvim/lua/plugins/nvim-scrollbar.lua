@@ -10,10 +10,6 @@ return {
   lazy = false,
   config = function()
     require("scrollbar").setup({
-      handle = {
-        blend = 0,
-        color = colors.bg_highlight,
-      },
       marks = {
         Search = { color = colors.orange },
         Error = { color = colors.error },

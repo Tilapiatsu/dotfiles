@@ -20,6 +20,7 @@ text/plain=com.microsoft.VSCode.desktop
 text/x-python=com.microsoft.VSCode.desktop;
 x-scheme-handler/http=brave.desktop
 x-scheme-handler/https=brave.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop;
 
 [Default Applications]
 application/json=com.microsoft.VSCode.desktop
@@ -47,3 +48,4 @@ x-scheme-handler/rclone=rclone-ui-handler.desktop
 x-scheme-handler/rpi-imager=com.raspberrypi.rpi-imager-uri-handler.desktop
 x-scheme-handler/sgnl=signal.desktop
 x-scheme-handler/signalcaptcha=signal.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop

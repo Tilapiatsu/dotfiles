@@ -172,7 +172,7 @@
       "dot": false,
       "hoverPopouts": false,
       "hideOnLastDisplay": true,
-      "useOverlayLayer": true,
+      "useOverlayLayer": false,
       "hideOnFullscreen": true,
       "clickThrough": false,
       "barLengthMode": "full",

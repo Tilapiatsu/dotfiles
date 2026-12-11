@@ -11,6 +11,7 @@ include "modules/animations.kdl"
 include "modules/inputs.kdl"
 include "modules/layout.kdl"
 include "modules/windows.kdl"
+include "dms/input.kdl"
 
 config-notification {
     disable-failed

@@ -110,16 +110,44 @@
           "enabled": true
         },
         {
-          "id": "network_speed_monitor",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "net",
+              "vals": [
+                "down",
+                "up"
+              ]
+            }
+          ]
         },
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -215,20 +243,9 @@
         "transparency": 0.79,
         "colorMode": "primary",
         "customColor": "#ffffff",
-        "showCpu": true,
-        "showCpuGraph": true,
-        "showCpuTemp": true,
-        "showGpuTemp": true,
-        "gpuPciId": "10de:2216",
-        "showMemory": true,
-        "showMemoryGraph": true,
-        "showNetwork": true,
-        "showNetworkGraph": true,
-        "showDisk": true,
         "showTopProcesses": false,
         "topProcessCount": 3,
         "topProcessSortBy": "cpu",
-        "layoutMode": "auto",
         "graphInterval": 60,
         "displayPreferences": [
           "all"
@@ -236,7 +253,55 @@
         "syncPositionAcrossScreens": true,
         "clickThrough": false,
         "showOnOverviewOnly": false,
-        "showOnOverview": false
+        "showOnOverview": false,
+        "metrics": [
+          {
+            "device": "cpu",
+            "vals": [
+              "usage",
+              "temp"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "memory",
+            "vals": [
+              "used"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "net",
+            "vals": [
+              "down",
+              "up"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "disk",
+            "vals": [
+              "read",
+              "write",
+              "space"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "gpu:10de:2216",
+            "vals": [
+              "temp"
+            ],
+            "graph": false,
+            "on": true
+          }
+        ],
+        "layout": "tiles",
+        "style": "icon"
       },
       "group": "dwg_1771279230966_cxs515tvo"
     },
@@ -281,12 +346,12 @@
   "frameRounding": 4,
   "frameScreenPreferences": [
     {
-      "name": "DP-1",
-      "model": "Cintiq 22"
+      "name": "DP-2",
+      "model": "EV2436W"
     }
   ],
   "frameBarSize": 38,
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 38,
   "blurBorderEnabled": true,
   "dockConfigs": [
@@ -307,6 +372,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 0.67,
       "followInterfaceStyle": false,
@@ -314,10 +380,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -596,5 +664,6 @@
   "iconThemeDark": "System Default",
   "currentThemeCategory": "dynamic",
   "generateThemeAtStartup": false,
-  "blurredWallpaperLayer": false
+  "blurredWallpaperLayer": false,
+  "motionDuration": 0
 }

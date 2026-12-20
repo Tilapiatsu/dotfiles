@@ -141,6 +141,7 @@ window-rule {
     match app-id="WebApp"
     match app-id="UnrealEditor"
     match title="Quick Capture"
+    match app-id="clipstudiopaint.exe"
     opacity 1.0
 }
 window-rule {

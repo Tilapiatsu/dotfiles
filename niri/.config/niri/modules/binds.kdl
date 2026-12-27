@@ -31,8 +31,8 @@ binds {
     Mod+Escape hotkey-overlay-title="Logout" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
     Mod+B hotkey-overlay-title="Open Browser: brave" { spawn-sh "brave"; }
     Mod+Shift+B hotkey-overlay-title="blender" { spawn "blender"; }
-    // Mod+E hotkey-overlay-title="File Manager: dolphin" { spawn-sh "dolphin"; }
-    Mod+E hotkey-overlay-title="File Manager: rustyfiles" { spawn-sh "rustyfiles"; }
+    Mod+E hotkey-overlay-title="File Manager: dolphin" { spawn-sh "dolphin"; }
+    // Mod+E hotkey-overlay-title="File Manager: rustyfiles" { spawn-sh "rustyfiles"; }
     Mod+Shift+E hotkey-overlay-title="File Manager: superfile" { spawn-sh "kitty spf"; }
     Mod+I hotkey-overlay-title="Package Manager: pacsea" { spawn-sh "kitty pacsea"; }
     Mod+C hotkey-overlay-title="Calc: gnome-calculator" { spawn-sh "gnome-calculator"; }

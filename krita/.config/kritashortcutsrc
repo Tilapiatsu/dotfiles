@@ -1,4 +1,5 @@
 [Shortcuts]
 KisToolSelectPolygonal=L
 SvgTextTool=T
+file_export_file=Ctrl+Alt+Shift+E
 make_brush_color_lighter=;\s

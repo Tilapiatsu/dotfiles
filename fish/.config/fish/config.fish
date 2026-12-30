@@ -9,7 +9,7 @@ alias dot="~/DOTFILES/"
 alias tila="~/TILAPIATSU/"
 alias projects="~/PROJECTS/"
 
-set -x SSH_AUTH_SOCK $XDG_RUNTIME_DIR/ssh-agent.socket
+# set -x SSH_AUTH_SOCK $XDG_RUNTIME_DIR/ssh-agent.socket
 
 # overwrite greeting
 # potentially disabling fastfetch
